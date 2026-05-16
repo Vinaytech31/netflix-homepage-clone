@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hero-bg">
+        <div class="hero-overlay"></div>
+        <header class="header">
+            <div class="logo">NETFLIX CLONE</div>
+            <div class="header-controls">
+                <div class="language-select">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" class="lang-icon">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M10.7668 5.33333L10.5038 5.99715L9.39714 8.74163L8.85758 10.08L8.25692 11.58C8.15822 11.826 7.80856 11.826 7.70987 11.58L7.1092 10.08L6.56964 8.74163L5.46296 5.99715L5.19996 5.33333C5.07684 5.02562 5.30398 4.66667 5.63584 4.66667H10.3309C10.6628 4.66667 10.8899 5.02562 10.7668 5.33333ZM11.0264 4H4.94038C4.14815 4 3.60522 4.85703 3.89938 5.59267L4.69248 7.575L5.79589 10.311L6.33129 11.649L6.9666 13.237C7.29177 14.05 8.67501 14.05 9.00018 13.237L9.63549 11.649L10.1709 10.311L11.2743 7.575L12.0674 5.59267C12.3615 4.85703 11.8186 4 11.0264 4Z" fill="white"/>
+                    </svg>
+                    <select>
+                        <option value="en">English</option>
+                    </select>
+                </div>
+                <button class="btn-signin">Sign In</button>
+            </div>
+        </header>
+
+        <main class="hero-content">
+            <h1 class="hero-title">Unlimited films,<br>series and more</h1>
+            <p class="hero-subtitle">Starts at US$7.99. Cancel at any time.</p>
+            <p class="hero-prompt">Ready to watch? Enter your email to create or restart your membership.</p>
+            
+            <form class="email-form" id="signup-form">
+                <div class="input-container">
+                    <input type="email" id="email" required placeholder=" " />
+                    <label for="email">Email address</label>
+                </div>
+                <button type="submit" class="btn-get-started">
+                    Get Started
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8.5 5L15.5 12L8.5 19" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </form>
+        </main>
+        <div class="hero-curve"></div>
+    </div>
+
+    <!-- Body Sections -->
+    <section class="features">
+        <div class="feature-row">
+            <div class="feature-text">
+                <h2>Enjoy on your TV</h2>
+                <p>Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players, and more.</p>
+            </div>
+            <div class="feature-media">
+                <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png" alt="TV">
+                <video class="feature-video" autoplay playsinline muted loop>
+                    <source src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/video-tv-0819.m4v" type="video/mp4">
+                </video>
+            </div>
+        </div>
+
+        <div class="feature-divider"></div>
+
+        <div class="feature-row reverse">
+            <div class="feature-text">
+                <h2>Download your shows to watch offline</h2>
+                <p>Save your favorites easily and always have something to watch.</p>
+            </div>
+            <div class="feature-media">
+                <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/mobile-0819.jpg" alt="Mobile">
+                <div class="download-card">
+                    <img class="download-poster" src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/boxshot.png" alt="Poster">
+                    <div class="download-text">
+                        <div class="download-title">Stranger Things</div>
+                        <div class="download-status">Downloading...</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-divider"></div>
+
+        <div class="feature-row">
+            <div class="feature-text">
+                <h2>Watch everywhere</h2>
+                <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+            </div>
+            <div class="feature-media">
+                <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/device-pile.png" alt="Device Pile">
+                <video class="feature-video video-small" autoplay playsinline muted loop>
+                    <source src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/video-devices.m4v" type="video/mp4">
+                </video>
+            </div>
+        </div>
+
+        <div class="feature-divider"></div>
+
+        <div class="feature-row reverse">
+            <div class="feature-text">
+                <h2>Create profiles for kids</h2>
+                <p>Send kids on adventures with their favorite characters in a space made just for them—free with your membership.</p>
+            </div>
+            <div class="feature-media">
+                <img src="https://occ-0-116-114.1.nflxso.net/dnm/api/v6/19OhWN2dO19C9txTON9tvTFtefw/AAAABejKYujIIDQciqmGJW8oBi111M3ceeiQcVz26cmF_Zn2S4BaCuuLLAHEmsQ8vAyWv100YV0Jg4gXQw6E_L0-Fq_s4eZ0bYw-XwPE.png?r=f4d" alt="Kids">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p class="footer-phone">Questions? Call <a href="tel:1-844-505-2993">1-844-505-2993</a></p>
+        <div class="footer-cols">
+            <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Investor Relations</a></li>
+                <li><a href="#">Ways to Watch</a></li>
+                <li><a href="#">Corporate Information</a></li>
+                <li><a href="#">Only on Netflix</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Jobs</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Account</a></li>
+                <li><a href="#">Redeem Gift Cards</a></li>
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Speed Test</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Media Center</a></li>
+                <li><a href="#">Buy Gift Cards</a></li>
+                <li><a href="#">Cookie Preferences</a></li>
+                <li><a href="#">Legal Notices</a></li>
+            </ul>
+        </div>
+        
+        <div class="language-select footer-lang">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" class="lang-icon">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M10.7668 5.33333L10.5038 5.99715L9.39714 8.74163L8.85758 10.08L8.25692 11.58C8.15822 11.826 7.80856 11.826 7.70987 11.58L7.1092 10.08L6.56964 8.74163L5.46296 5.99715L5.19996 5.33333C5.07684 5.02562 5.30398 4.66667 5.63584 4.66667H10.3309C10.6628 4.66667 10.8899 5.02562 10.7668 5.33333ZM11.0264 4H4.94038C4.14815 4 3.60522 4.85703 3.89938 5.59267L4.69248 7.575L5.79589 10.311L6.33129 11.649L6.9666 13.237C7.29177 14.05 8.67501 14.05 9.00018 13.237L9.63549 11.649L10.1709 10.311L11.2743 7.575L12.0674 5.59267C12.3615 4.85703 11.8186 4 11.0264 4Z" fill="white"/>
+            </svg>
+            <select>
+                <option value="en">English</option>
+            </select>
+        </div>
+        <p class="footer-country">Netflix Clone</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
